@@ -1,0 +1,9 @@
+name: Callee
+
+on: workflow_dispatch
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "event=$GITHUB_EVENT_NAME actor=$GITHUB_ACTOR"
